@@ -1,5 +1,5 @@
 import { AsyncPipe } from '@angular/common';
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { RouterOutlet } from '@angular/router';
 import dayjs from 'dayjs';
@@ -12,6 +12,7 @@ import { InternalFacade } from '../store/internal.facade';
   selector: 'app-template',
   imports: [RouterOutlet, HeaderComponent, AsyncPipe],
   templateUrl: './template.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './template.component.scss',
 })
 export class TemplateComponent {

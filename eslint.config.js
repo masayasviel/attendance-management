@@ -22,6 +22,8 @@ module.exports = tseslint.config(
     processor: angular.processInlineTemplates,
     rules: {
       'unused-imports/no-unused-imports': 'error',
+      // Angular 22への移行で既存の挙動を保つためEagerを明示しているので無効化（OnPushへ移行したら削除する）
+      '@angular-eslint/prefer-on-push-component-change-detection': 'off',
       'import/order': [
         'error',
         {
