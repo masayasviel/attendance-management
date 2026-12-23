@@ -1,4 +1,4 @@
-import { Component, effect, input, output, ChangeDetectionStrategy } from '@angular/core';
+import { Component, effect, input, output } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { MatTableDataSource, MatTableModule } from '@angular/material/table';
@@ -10,7 +10,6 @@ import { DayjsFormatPipe } from '../../pipe/dayjs-format.pipe';
   selector: 'app-attendance-table',
   imports: [MatButtonModule, MatTableModule, MatIconModule, DayjsFormatPipe],
   templateUrl: './attendance-table.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './attendance-table.component.scss',
 })
 export class AttendanceTableComponent {
