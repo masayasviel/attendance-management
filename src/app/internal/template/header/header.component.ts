@@ -1,4 +1,4 @@
-import { Component, type OnDestroy, type OnInit, effect, input, output, ChangeDetectionStrategy } from '@angular/core';
+import { Component, type OnDestroy, type OnInit, effect, input, output } from '@angular/core';
 import { FormControl, FormsModule, ReactiveFormsModule, Validators } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -9,7 +9,6 @@ import { Subscription, filter } from 'rxjs';
   selector: 'app-header',
   imports: [MatButtonModule, ReactiveFormsModule, FormsModule, MatFormFieldModule, MatInputModule],
   templateUrl: './header.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './header.component.scss',
 })
 export class HeaderComponent implements OnInit, OnDestroy {
